@@ -60,14 +60,19 @@ Material:
     m_Ints: []
     m_Floats:
     - _Depth: 10.9
-    - _Displacement: 33.66
+    - _Displacement: 0.3
+    - _FoamCutoff: 0.98
     - _Normal_strenght: 0.447
-    - _QueueControl: 0
+    - _QueueControl: 1
     - _QueueOffset: 0
     - _Smothness: 0.738
+    - _foamamount: 87.51
+    - _foamscale: 146.7
+    - _foamspeed: 0.01
     - _strenght: 0.008
     m_Colors:
     - _Deep_water_Color: {r: 0, g: 0.2614692, b: 0.5660378, a: 1}
+    - _Foamcolor: {r: 1.9999999, g: 1.9999999, b: 1.9999999, a: 1}
     - _Shallow_water_color: {r: 0.2971698, g: 0.7708162, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
